@@ -13,19 +13,19 @@ ROOT = Path(__file__).parent
 PREVIEW = ROOT / "site"
 SERVICES = {
     "reeducation-fonctionnelle/": (
-        "Rééducation fonctionnelle à Thiais Village",
-        "Rééducation fonctionnelle et post-opératoire",
+        "Rééducation fonctionnelle, cancer du sein, abdo & respiratoire à Thiais",
+        "Rééducation fonctionnelle, orthopédique, post-opératoire, cancer du sein, abdominale et respiratoire",
         "Rééducation fonctionnelle",
     ),
     "balneotherapie/": (
         "Balnéothérapie à Thiais Village",
-        "Rééducation en bassin",
+        "Balnéothérapie et rééducation en eau chaude",
         "Balnéothérapie",
     ),
     "reeducation-sportive/": (
-        "Rééducation sportive à Thiais Village",
-        "Rééducation sportive",
-        "Rééducation sportive",
+        "Kinésithérapie du sport & performance physique à Thiais",
+        "Kinésithérapie du sport, performance sportive et condition physique",
+        "Kiné du sport & performance",
     ),
 }
 INFO_PAGES = {

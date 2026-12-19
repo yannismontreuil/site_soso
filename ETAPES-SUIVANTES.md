@@ -3,20 +3,29 @@
 Le site est déjà **en ligne, indexable et complet** à l’adresse :
 **https://yannismontreuil.github.io/site_soso/**
 
-Tout le socle technique est prêt (5 pages ciblées, portrait et visuel balnéo optimisés AVIF/WebP, données structurées `Physiotherapy` / `Person` / `FAQPage` / `BreadcrumbList`, `sitemap.xml`, `robots.txt`, `llms.txt` pour les IA, déploiement automatique GitHub Pages).
+Tout le socle technique est prêt :
+- 5 pages ciblées couvrant les mots-clés kiné les plus recherchés (*rééducation fonctionnelle, dos, lombalgie, sciatique, épaule, genou, hanche & bassin, cheville, entorse, tendinite, post-opératoire, balnéothérapie, kiné du sport, performance sportive & condition physique, cancer du sein, drainage lymphatique, rééducation abdominale, kiné respiratoire & cardiovasculaire*).
+- Prise de rendez-vous **100 % directe par SMS ou appel au 07 56 86 83 53** (sans Doctolib).
+- Données structurées `Physiotherapy`, `Person`, `FAQPage`, `Service`, `BreadcrumbList`, `sitemap.xml`, `robots.txt` et `llms.txt` pour Google, Bing et les IA.
 
-Voici les **seules étapes hors-code** qu’il reste à faire pour transformer le site en machine à rendez-vous — classées par impact décroissant.
+Voici les **seules étapes hors-code** qu’il reste à faire pour passer en tête localement — classées par impact décroissant.
 
 ---
 
 ## Priorité 1 — Google Business Profile / Google Maps (impact le plus fort)
 
-Aujourd’hui, Sophia apparaît 6ᵉ sur « kiné Thiais » et 5ᵉ sur « kiné sport Thiais ». Passer dans le **Top 3 Google Maps** génère le plus gros volume de nouveaux patients.
+Aujourd’hui, Sophia apparaît 6ᵉ sur « kiné Thiais » et 5ᵉ sur « kiné sport Thiais ». Passer dans le **Top 3 Google Maps** génère le plus gros volume d’appels et de SMS.
 
-- [ ] **Relier le site à la fiche Google Maps individuelle de Sophia** (`Place ID : ChIJf7SS26F15kcR6iAfjTH62KQ`) : ajouter l’URL du site dans le champ *Site web* et le lien Doctolib individuel (`https://www.doctolib.fr/masseur-kinesitherapeute/thiais/sophia-montreuil`) dans *Lien de rendez-vous*.
-- [ ] **Harmoniser les horaires** : Google Maps affichait 19 h alors que Doctolib affiche **mardi – samedi, 9 h – 20 h**. Les horaires doivent être identiques partout.
-- [ ] **Remplir l’onglet « Services » de Google Business Profile** avec les mots-clés exacts : *Rééducation fonctionnelle et post-opératoire*, *Balnéothérapie (rééducation en bassin)*, *Kinésithérapie du sport*, *Mal de dos / lombalgie / sciatique*.
-- [ ] **Ajouter 5 à 8 vraies photos sur la fiche Google** : portrait de Sophia, salle de rééducation, bassin de balnéothérapie, entrée exacte à Thiais Village.
+- [ ] **Relier le site à la fiche Google Maps individuelle de Sophia** (`Place ID : ChIJf7SS26F15kcR6iAfjTH62KQ`) : renseigner l’URL du site dans *Site web* et vérifier que le numéro affiché est bien **`07 56 86 83 53`**.
+- [ ] **Harmoniser les horaires** : Google Maps affichait 19 h alors que le cabinet ouvre du **mardi au samedi, 9 h – 20 h**. Les horaires doivent être identiques partout.
+- [ ] **Remplir l’onglet « Services » de Google Business Profile** avec les mots-clés exacts du site :
+  - *Rééducation fonctionnelle & orthopédique (dos, épaule, genou, hanche et bassin, cheville, post-opératoire)*
+  - *Balnéothérapie à Thiais Village*
+  - *Kinésithérapie du sport (entorse, LCA, tendinopathie)*
+  - *Performance sportive & condition physique*
+  - *Suivi après cancer du sein, drainage lymphatique & rééducation abdominale*
+  - *Kinésithérapie respiratoire & cardiovasculaire*
+- [ ] **Ajouter 5 à 8 vraies photos sur la fiche Google** : portrait de Sophia, salle de rééducation, espace de balnéothérapie, entrée exacte à Thiais Village.
 - [ ] **Lancer la boucle d’avis patients** (objectif 20–30 avis récents 5★) avec le lien direct :
   `https://search.google.com/local/writereview?placeid=ChIJf7SS26F15kcR6iAfjTH62KQ`
   Répondre à chaque avis en 1–2 phrases naturelles.
@@ -30,27 +39,19 @@ Aujourd’hui, Sophia apparaît 6ᵉ sur « kiné Thiais » et 5ᵉ sur « kiné
   - Soumettre le sitemap : `sitemap.xml`.
   - Demander l’indexation des 5 pages (`/`, `/reeducation-fonctionnelle/`, `/balneotherapie/`, `/reeducation-sportive/`, `/infos-pratiques/`).
 - [ ] **Bing Webmaster Tools** (https://www.bing.com/webmasters) :
-  - Importer directement depuis Google Search Console en 1 clic *(c’est ce qui accélère aussi l’indexation dans **ChatGPT Search** et **Copilot**)*.
+  - Importer directement depuis Google Search Console en 1 clic *(accélère aussi la visibilité dans **ChatGPT Search** et **Copilot**)*.
 - [ ] **Apple Business Connect** (https://businessconnect.apple.com/) :
-  - Revendiquer la fiche sur Apple Plans (très utilisé sur iPhone) avec le même nom, adresse, téléphone, horaires et site web.
+  - Revendiquer la fiche sur Apple Plans (très utilisé sur iPhone) avec exactement le même nom, adresse, téléphone (`07 56 86 83 53`), horaires et site web.
 
 ---
 
-## Priorité 3 — Vérifier le tunnel Doctolib sur téléphone (5 minutes)
+## Priorité 3 — Passer sur un vrai nom de domaine `.fr` (recommandé pour le SEO long terme)
 
-- [ ] Ouvrir `https://www.doctolib.fr/masseur-kinesitherapeute/thiais/sophia-montreuil` en **navigation privée sur mobile** (comme un nouveau patient).
-- [ ] Vérifier que les motifs sont clairs (*Première séance / bilan*, *Balnéothérapie*, *Kinésithérapie du sport*) et que des créneaux sont bien visibles pour les nouveaux patients (notamment en soirée 18 h–20 h et le samedi).
-- [ ] Si Doctolib propose un champ « Site internet », y ajouter l’URL du site.
-
----
-
-## Priorité 4 — Passer sur un vrai nom de domaine `.fr` (recommandé pour le SEO long terme)
-
-L’URL GitHub Pages (`yannismontreuil.github.io/site_soso/`) fonctionne immédiatement et gratuitement, mais un domaine propre comme **`sophiamontreuil.fr`** (~10 €/an) inspire encore plus confiance et renforce le référencement.
+L’URL GitHub Pages fonctionne immédiatement et gratuitement, mais un domaine propre comme **`sophiamontreuil.fr`** (~10 €/an) renforce la crédibilité et le référencement.
 
 - [ ] Réserver **`sophiamontreuil.fr`** (OVHcloud, Gandi ou Cloudflare Registrar) au nom de Sophia.
 - [ ] Dans GitHub : **Settings → Pages → Custom domain** → saisir `sophiamontreuil.fr` et cocher **Enforce HTTPS**.
-- [ ] Compléter `publication.json` (SIRET, numéro d’Ordre, hébergeur, honoraires/accessibilité si souhaité — le RPPS `10112298491` est déjà rempli) pour générer les **mentions légales** complètes.
+- [ ] Compléter `publication.json` (SIRET, numéro d’Ordre, hébergeur, honoraires/accessibilité si souhaité — le RPPS `10112298491` est déjà renseigné) pour générer les **mentions légales** complètes.
 
 ---
 
@@ -64,7 +65,7 @@ Aujourd’hui le site affiche `5,0 ★★★★★ Google Maps ↗` (cliquable v
 
 ---
 
-## Optionnel — Remplacer le visuel d’illustration balnéo
+## Optionnel — Photos du cabinet
 
-- [ ] Dès que Sophia dispose d’une vraie photo lumineuse du bassin de Thiais Village, remplacer `site/assets/balneo-thiais.webp` (et `.avif`) et retirer la mention « Illustration » dans `site/balneotherapie/index.html` (guide pas-à-pas dans [MODIFIER-LE-SITE.md](MODIFIER-LE-SITE.md)).
+- [ ] Dès que Sophia dispose d’une vraie photo de l’espace de balnéothérapie de Thiais Village, remplacer `site/assets/balneo-thiais.webp` (et `.avif`) et retirer la mention « Illustration » dans `site/balneotherapie/index.html` (guide pas-à-pas dans [MODIFIER-LE-SITE.md](MODIFIER-LE-SITE.md)).
 - [ ] Confirmer avec Sophia qu’elle autorise la diffusion de son portrait actuel sur le site public.

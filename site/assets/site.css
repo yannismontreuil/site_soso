@@ -234,8 +234,25 @@ img { display: block; max-width: 100%; }
 }
 .care-card h3 { margin: 1rem 0 .45rem; font-size: 1.11rem; line-height: 1.25; }
 .care-card p, .additional { font-size: .94rem; }
+.care-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .32rem .38rem;
+  margin: .8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.care-tags li {
+  padding: .18rem .52rem;
+  border-radius: 6px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: .76rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
 .care-card a.quiet-link { margin-top: auto; padding-top: .95rem; }
-.additional { max-width: 53rem; margin-top: 1.35rem; }
+.additional { max-width: 58rem; margin-top: 1.5rem; }
 .care-icon { display: grid; align-content: center; justify-content: center; gap: 2px; width: 43px; height: 43px; background: #e0eee4; border-radius: 50%; }
 .care-icon i { display: block; width: 17px; height: 4px; border-top: 1.6px solid var(--green); }
 .mobility i { width: 11px; border-radius: 8px; transform: rotate(-42deg); }
@@ -245,6 +262,16 @@ img { display: block; max-width: 100%; }
 .sport i { width: 9px; transform: rotate(-43deg); }
 .sport i:nth-child(2) { margin-left: 5px; }
 .sport i:nth-child(3) { margin-left: 10px; }
+.perf i { width: 8px; margin-left: auto; border-top-width: 1.8px; }
+.perf i:nth-child(2) { width: 13px; }
+.perf i:nth-child(3) { width: 18px; }
+.women i { width: 13px; height: 6px; border: 1.6px solid var(--green); border-radius: 50%; }
+.women i:nth-child(2) { width: 7px; height: 7px; margin: -4px auto 0; border-top: 0; border-radius: 0 0 50% 50%; }
+.women i:nth-child(3) { display: none; }
+.breath i { width: 14px; border-radius: 99px; }
+.breath i:nth-child(1) { width: 10px; }
+.breath i:nth-child(2) { width: 17px; }
+.breath i:nth-child(3) { width: 12px; }
 
 .steps-section { border-bottom: 1px solid var(--line); }
 .steps-grid {
@@ -363,6 +390,7 @@ img { display: block; max-width: 100%; }
   .wrap { width: calc(100% - 64px); }
   .header-book { font-size: .8rem; }
   .navigation { gap: 1.1rem; }
+  .care-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 720px) {
@@ -394,7 +422,7 @@ img { display: block; max-width: 100%; }
   .footer-inner { flex-wrap: wrap; padding-block: 1rem; }
   .mobile-book {
     display: grid;
-    grid-template-columns: .7fr 1.3fr;
+    grid-template-columns: 1fr 1fr;
     position: fixed;
     z-index: 2;
     inset: auto 0 0;

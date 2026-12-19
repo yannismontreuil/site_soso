@@ -19,9 +19,9 @@ Le site se met à jour **tout seul en 30 secondes** dès qu’une modification e
 | Ce que vous voulez modifier | Fichier à ouvrir sur GitHub |
 |---|---|
 | **Page d’accueil** (titre, présentation, horaires, téléphone, parcours, accès, FAQ) | [`site/index.html`](site/index.html) |
-| **Page Rééducation fonctionnelle** (mal de dos, articulations, post-opératoire) | [`site/reeducation-fonctionnelle/index.html`](site/reeducation-fonctionnelle/index.html) |
-| **Page Balnéothérapie** (séances en bassin, affaires à prévoir) | [`site/balneotherapie/index.html`](site/balneotherapie/index.html) |
-| **Page Rééducation sportive** (reprise du sport, blessures) | [`site/reeducation-sportive/index.html`](site/reeducation-sportive/index.html) |
+| **Page Rééducation fonctionnelle** (dos, cheville, cancer du sein, abdo, respiratoire) | [`site/reeducation-fonctionnelle/index.html`](site/reeducation-fonctionnelle/index.html) |
+| **Page Balnéothérapie** (rééducation en eau chaude, affaires à prévoir) | [`site/balneotherapie/index.html`](site/balneotherapie/index.html) |
+| **Page Kiné du sport & performance** (reprise du sport, blessures, condition physique) | [`site/reeducation-sportive/index.html`](site/reeducation-sportive/index.html) |
 | **Page Infos pratiques** (ordonnance, remboursement, trajets) | [`site/infos-pratiques/index.html`](site/infos-pratiques/index.html) |
 | **Fiche résumée pour les IA** (ChatGPT, Claude, Perplexity) | [`site/llms.txt`](site/llms.txt) |
 | **Couleurs du site** (fond crème, vert foncé) | [`site/assets/site.css`](site/assets/site.css) (lignes 19 à 27) |

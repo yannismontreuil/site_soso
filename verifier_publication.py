@@ -1,4 +1,4 @@
-"""Vérifie les pages, les liens Doctolib et l'accès des robots après mise en ligne."""
+"""Vérifie les pages, les liens SMS/appel et l'accès des robots après mise en ligne."""
 
 import argparse
 import re
@@ -11,7 +11,8 @@ from xml.etree import ElementTree
 
 from publier import INFO_PAGES, SERVICES
 
-DOCTOLIB = "https://www.doctolib.fr/masseur-kinesitherapeute/thiais/sophia-montreuil"
+PHONE_LINK = "tel:+33756868353"
+SMS_LINK = "sms:+33756868353"
 BOTS = ("Googlebot", "bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot")
 ROBOTS_META = {"robots", *(bot.lower() for bot in BOTS)}
 
@@ -50,23 +51,23 @@ def check_page(url, agent):
     directives = page.robots_rules + headers.get_all("X-Robots-Tag", [])
     if any(re.search(r"\b(?:noindex|none)\b", rule, re.I) for rule in directives):
         raise ValueError(f"{url} → directive d’exclusion de l’index détectée")
-    if DOCTOLIB not in page.links:
-        raise ValueError(f"{url} → lien direct vers la fiche Doctolib absent")
+    if PHONE_LINK not in page.links or SMS_LINK not in page.links:
+        raise ValueError(f"{url} → lien direct appel ({PHONE_LINK}) ou SMS ({SMS_LINK}) absent")
+    if any("doctolib.fr" in link.lower() for link in page.links):
+        raise ValueError(f"{url} → lien Doctolib inattendu détecté")
     return page
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("url", help="Racine HTTPS publique, par exemple https://sophiamontreuil.fr/")
+    parser.add_argument("url", help="URL HTTPS publique, par exemple https://yannismontreuil.github.io/site_soso/")
     args = parser.parse_args()
     base = args.url.rstrip("/") + "/"
     target = urlsplit(base)
-    if target.scheme != "https" or not target.hostname or target.path != "/" or target.query or target.fragment:
-        parser.error("Indiquer la racine HTTPS du site.")
+    if target.scheme != "https" or not target.hostname or target.query or target.fragment:
+        parser.error("Indiquer l’URL HTTPS publique du site.")
     sitemap_url = urljoin(base, "sitemap.xml")
     try:
-        # L'agent générique vérifie la publication ordinaire, puis chaque agent
-        # de recherche vérifie sa propre réponse depuis cette machine.
         identity = "SophiaSiteCheck/1.0"
         robots_url = urljoin(base, "robots.txt")
         robots, _ = fetch(robots_url, identity)
@@ -82,8 +83,8 @@ def main():
             raise ValueError(f"Sitemap → pages manquantes : {', '.join(sorted(expected - live_pages))}")
         llms_url = urljoin(base, "llms.txt")
         llms_text, _ = fetch(llms_url, identity)
-        if DOCTOLIB not in llms_text or "{{BASE_URL}}" in llms_text:
-            raise ValueError("llms.txt → lien Doctolib absent ou URL de base non résolue")
+        if "07 56 86 83 53" not in llms_text or "{{BASE_URL}}" in llms_text or "doctolib" in llms_text.lower():
+            raise ValueError("llms.txt → coordonnées SMS/appel absentes, URL non résolue ou mention Doctolib présente")
         for page_url in sorted(expected):
             page = check_page(page_url, identity)
             if page_url == base:
@@ -94,7 +95,7 @@ def main():
                 if not rules.can_fetch(agent, page_url):
                     raise ValueError(f"{page_url} → robots.txt bloque {agent}")
                 check_page(page_url, agent)
-        print("Pages publiques, sitemap, liens Doctolib et réponses aux agents de recherche vérifiés.")
+        print("Pages publiques, sitemap, liens SMS/appel et réponses aux agents de recherche vérifiés.")
         return 0
     except (OSError, ValueError, ElementTree.ParseError) as error:
         print(f"Vérification arrêtée : {error}", file=sys.stderr)
