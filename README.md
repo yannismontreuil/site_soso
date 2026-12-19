@@ -1,5 +1,8 @@
 # Sophia Montreuil · Vitrine du cabinet à Thiais
 
+> **Vous voulez modifier un texte, un horaire ou une photo sans savoir coder ?**  
+> Suivez le guide simple pas-à-pas : **[MODIFIER-LE-SITE.md](MODIFIER-LE-SITE.md)**
+
 ## Ouvrir la prévisualisation
 
 ```bash
