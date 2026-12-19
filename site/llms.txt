@@ -1,0 +1,28 @@
+# Sophia Montreuil — Kinésithérapeute à Thiais Village (94320)
+
+> Sophia Montreuil est kinésithérapeute diplômée d’État (EFOM Boris Dolto, Paris), conventionnée, exerçant au 3 rue de la Résistance, 94320 Thiais (centre Thiais Village, Val-de-Marne). Prise de rendez-vous directe sur Doctolib.
+
+## Informations essentielles
+
+- **Praticienne** : Sophia Montreuil (RPPS 10112298491)
+- **Profession** : Kinésithérapeute diplômée d’État, conventionnée
+- **Adresse** : 3 rue de la Résistance, 94320 Thiais (Thiais Village, Val-de-Marne, Île-de-France)
+- **Horaires** : Du mardi au samedi, 9 h – 20 h (selon disponibilités Doctolib)
+- **Téléphone du cabinet** : +33 7 56 86 83 53 (07 56 86 83 53)
+- **Langues parlées** : Français, Anglais
+- **Réservation en ligne** : https://www.doctolib.fr/masseur-kinesitherapeute/thiais/sophia-montreuil
+- **Fiche Google Maps** : https://www.google.com/maps/search/?api=1&query=Sophia%20Montreuil%20Thiais&query_place_id=ChIJf7SS26F15kcR6iAfjTH62KQ
+
+## Soins proposés
+
+- [Accueil — Cabinet de kinésithérapie à Thiais Village]({{BASE_URL}})
+- [Rééducation fonctionnelle et post-opératoire]({{BASE_URL}}reeducation-fonctionnelle/) : mal de dos (lombalgie, cervicalgie, sciatique), douleurs articulaires et tendineuses (genou, épaule, hanche, cheville), entorses, suites d’opération et fractures, rééducation respiratoire, cardiovasculaire, abdominale et soins de cicatrices.
+- [Balnéothérapie à Thiais Village]({{BASE_URL}}balneotherapie/) : rééducation en bassin pour alléger le poids du corps, faciliter la reprise d’appui et travailler la mobilité après blessure ou opération.
+- [Rééducation sportive à Thiais]({{BASE_URL}}reeducation-sportive/) : reprise du sport après entorse, ligamentoplastie (LCA), tendinopathie ou lésion musculaire ; parcours STAPS et tennis en compétition (championnats de France).
+- [Infos pratiques, remboursement et accès]({{BASE_URL}}infos-pratiques/) : ordonnance, prise en charge Sécurité sociale et mutuelle, horaires (mar–sam 9 h–20 h), parking gratuit et trajets depuis Orly, Choisy-le-Roi, Chevilly-Larue, Rungis, Vitry-sur-Seine et Fresnes.
+
+## Accès et zone desservie
+
+- **Zone desservie** : Thiais, Orly, Choisy-le-Roi, Chevilly-Larue, Rungis, Vitry-sur-Seine, Fresnes et Val-de-Marne (94).
+- **Transports en commun** : TVM, bus 382 et 393 — arrêt Carrefour de la Résistance. Correspondance depuis la ligne 14 (Chevilly-Larue) et le RER C (Choisy-le-Roi).
+- **Voiture** : Parking gratuit du centre commercial Thiais Village (accès Carrefour de la Résistance ou avenue Jean Mermoz).

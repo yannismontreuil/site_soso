@@ -1,0 +1,11 @@
+# Données personnelles & fichiers locaux à ne jamais publier
+PHOTO-*.jpg
+publication.json
+
+# Dossiers de build temporaires & Python
+site-public/
+site-apercu/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
