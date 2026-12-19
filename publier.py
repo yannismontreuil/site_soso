@@ -70,7 +70,7 @@ def add_page_metadata(html, site_url, page_url, legal_link="", extra_metadata=""
         '  <meta property="og:image:type" content="image/jpeg">\n'
         '  <meta property="og:image:width" content="1200">\n'
         '  <meta property="og:image:height" content="630">\n'
-        '  <meta property="og:image:alt" content="Sophia Montreuil, kinésithérapeute à Thiais Village, 3 rue de la Résistance">\n'
+        '  <meta property="og:image:alt" content="Sophia Montreuil, kinésithérapeute, 3 rue de la Résistance, CC Thiais Village, 94320 Thiais">\n'
         '  <meta name="twitter:card" content="summary_large_image">\n'
         f"{extra_metadata}",
     )
