@@ -301,6 +301,31 @@ img { display: block; max-width: 100%; }
 .profile, .faq { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(1.3rem, 5vw, 5rem); }
 .profile h2, .office h2 { margin-top: .55rem; }
 .profile-role { margin-top: .75rem; }
+.credentials {
+  display: grid;
+  gap: .45rem;
+  margin: 1.25rem 0 0;
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+  font-size: .86rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+.credentials li {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+}
+.credentials li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--green);
+  transform: translateY(-1px);
+}
 .profile-copy p + p { margin-top: .75rem; }
 .profile-copy a { margin-top: .9rem; }
 

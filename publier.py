@@ -301,6 +301,16 @@ def main():
     for service_file, service_html in service_pages.items():
         (args.sortie / service_file).write_text(service_html, encoding="utf-8")
 
+    not_found = args.sortie / "404.html"
+    if not_found.exists():
+        base_path = urlsplit(url).path
+        not_found.write_text(
+            not_found.read_text(encoding="utf-8")
+            .replace('href="/assets/', f'href="{base_path}assets/')
+            .replace('href="/"', f'href="{base_path}"'),
+            encoding="utf-8",
+        )
+
     llms_path = args.sortie / "llms.txt"
     if llms_path.exists():
         llms_path.write_text(
