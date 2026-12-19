@@ -27,6 +27,8 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Générer le site public (SEO + sitemap + llms.txt)
         env:
