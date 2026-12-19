@@ -230,7 +230,7 @@ def main():
     )
     html = html.replace(
         '"@id": "#cabinet-sophia-montreuil",',
-        f'"@id": "{url}#cabinet-sophia-montreuil",\n        "url": "{url}",\n        "image": "{url}assets/sophia-montreuil.webp",',
+        f'"@id": "{url}#cabinet-sophia-montreuil",\n        "url": "{url}",\n        "logo": "{url}assets/logo.png",\n        "image": "{url}assets/sophia-montreuil.webp",',
     )
     rpps = infos["rpps"] if infos else "10112298491"
     html = html.replace(
