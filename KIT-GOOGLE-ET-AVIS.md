@@ -4,13 +4,14 @@ Tout est prêt pour que la mise à jour de la fiche Google de Sophia prenne **mo
 
 ---
 
-## 1. Description Google Business Profile (prête à coller — 708 caractères / 750 max)
+## 1. Description Google Business Profile (prête à coller — 690 caractères / 750 max)
 
-> Sophia Montreuil, kinésithérapeute diplômée d’État (EFOM Boris Dolto, Paris) et conventionnée, vous reçoit au 3 rue de la Résistance, CC Thiais Village, 94320 Thiais, du mardi au samedi de 9 h à 20 h (parking gratuit, accès TVM et bus 382/393).
+> Sophia Montreuil, kinésithérapeute diplômée d’État de l’EFOM Paris et conventionnée, vous accueille au 3 rue de la Résistance, CC Thiais Village (étage -1), 94320 Thiais, du mardi au samedi de 9 h à 20 h (parking gratuit, accès TVM et bus 382/393).
 >
-> Prises en charge au cabinet et en balnéothérapie : rééducation fonctionnelle et orthopédique (mal de dos, lombalgie, sciatique, cervicales, épaule, genou, hanche et bassin, cheville, tendinite, post-opératoire), kinésithérapie du sport, performance sportive et condition physique, suivi après cancer du sein (mobilité, cicatrices, drainage lymphatique), rééducation abdominale, kinésithérapie respiratoire et cardiovasculaire.
+> Séances de kinésithérapie au cabinet et en balnéothérapie : douleurs articulaires, musculaires et tendineuses (dos, lombalgie, sciatique, épaule, genou, hanche et bassin, cheville, tendinite, post-opératoire), kinésithérapie du sport, performance sportive et condition physique, suivi cancer du sein, rééducation abdominale, respiratoire et cardiovasculaire.
 >
-> Rendez-vous uniquement par SMS ou appel au 07 56 86 83 53.
+> 📞 Rendez-vous par SMS ou appel : 07 56 86 83 53
+> 🌐 https://sophiamontreuil.fr/
 
 ---
 
