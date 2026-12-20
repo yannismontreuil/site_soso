@@ -14,10 +14,10 @@
 ## Soins et mots-clés principaux
 
 - [Accueil — Cabinet de kinésithérapie à Thiais Village]({{BASE_URL}})
-- [Rééducation fonctionnelle, cancer du sein, abdo & respiratoire]({{BASE_URL}}reeducation-fonctionnelle/) : mal de dos (lombalgie, cervicalgie, sciatique, hernie discale), douleurs articulaires et tendineuses (épaule, genou, hanche et bassin, cheville, entorse, tendinite, arthrose), rééducation post-opératoire (prothèse, ligaments, fracture, cicatrices), suivi après cancer du sein (mobilité de l’épaule, drainage lymphatique manuel, cicatrices), rééducation abdominale (post-partum, diastasis), kinésithérapie respiratoire (désencombrement, asthme, BPCO) et cardiovasculaire.
+- [Rééducation fonctionnelle, cancer du sein, abdominale & respiratoire]({{BASE_URL}}reeducation-fonctionnelle/) : mal de dos (lombalgie, cervicalgie, sciatique, hernie discale), douleurs articulaires et tendineuses (épaule, genou, hanche et bassin, cheville, entorse, tendinite, arthrose), rééducation post-opératoire (prothèse, ligaments, fracture, cicatrices), suivi après cancer du sein (mobilité de l’épaule, drainage lymphatique manuel, cicatrices), rééducation abdominale (post-partum, diastasis), kinésithérapie respiratoire (désencombrement, asthme, BPCO) et cardiovasculaire.
 - [Balnéothérapie à Thiais Village]({{BASE_URL}}balneotherapie/) : séances de balnéothérapie en eau chaude pour alléger le poids du corps, faciliter la reprise d’appui, soulager les douleurs articulaires et accompagner la rééducation post-opératoire.
 - [Kinésithérapie du sport, performance sportive & condition physique]({{BASE_URL}}reeducation-sportive/) : entorse de cheville, genou (ligament croisé LCA, ménisque), tendinopathie, lésion musculaire, reprise du sport, prévention des blessures, préparation et condition physique ; parcours STAPS et tennis en compétition (championnats de France).
-- [Infos pratiques, remboursement et accès]({{BASE_URL}}infos-pratiques/) : réservation par SMS ou téléphone, ordonnance, prise en charge Sécurité sociale et mutuelle, horaires (mar–sam 9 h–20 h), parking gratuit et trajets depuis Orly, Choisy-le-Roi, Chevilly-Larue, Rungis, Vitry-sur-Seine et Fresnes.
+- [Infos pratiques, remboursement et accès]({{BASE_URL}}infos-pratiques/) : réservation par SMS ou téléphone, ordonnance, prise en charge Sécurité sociale et mutuelle, horaires (mardi au samedi, 9 h – 20 h), parking gratuit et trajets depuis Orly, Choisy-le-Roi, Chevilly-Larue, Rungis, Vitry-sur-Seine et Fresnes.
 
 ## Accès et zone desservie
 

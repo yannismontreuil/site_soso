@@ -13,7 +13,7 @@ ROOT = Path(__file__).parent
 PREVIEW = ROOT / "site"
 SERVICES = {
     "reeducation-fonctionnelle/": (
-        "Rééducation fonctionnelle, cancer du sein, abdo & respiratoire à Thiais",
+        "Rééducation fonctionnelle, cancer du sein, abdominale & respiratoire à Thiais",
         "Rééducation fonctionnelle, orthopédique, post-opératoire, cancer du sein, abdominale et respiratoire",
         "Rééducation fonctionnelle",
     ),
