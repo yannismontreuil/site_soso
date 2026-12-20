@@ -16,7 +16,7 @@ Tout est prêt pour que la mise à jour de la fiche Google de Sophia prenne **mo
 
 ## 2. Infos clés à vérifier sur la fiche Google Business Profile
 
-- **Site web** : `https://yannismontreuil.github.io/site_soso/` *(à remplacer plus tard par `https://sophiamontreuil.fr/` si vous achetez le domaine)*
+- **Site web** : `https://sophiamontreuil.fr/`
 - **Téléphone** : `07 56 86 83 53`
 - **Horaires** : Mardi, Mercredi, Jeudi, Vendredi, Samedi : `09:00 – 20:00` · Dimanche & Lundi : Fermé
 - **Services à ajouter dans Google Business Profile** :
@@ -49,7 +49,7 @@ https://search.google.com/local/writereview?placeid=ChIJf7SS26F15kcR6iAfjTH62KQ
 
 ## 4. Google Search Console & Bing (indexation accélérée)
 
-1. Ouvrir **https://search.google.com/search-console** → **Ajouter une propriété** → choisir **Préfixe de l’URL** : `https://yannismontreuil.github.io/site_soso/`
+1. Ouvrir **https://search.google.com/search-console** → **Ajouter une propriété** → choisir **Préfixe de l’URL** : `https://sophiamontreuil.fr/`
 2. Choisir la validation par **Balise HTML** : copier la ligne `<meta name="google-site-verification" content="..." />` et me la coller dans le chat → je l’ajoute au site et je pousse en 10 secondes.
 3. Une fois validé, ouvrir **Sitemaps** → saisir `sitemap.xml` → **Envoyer**.
 4. Ouvrir **https://www.bing.com/webmasters** → cliquer **Importer depuis Google Search Console** (1 clic, indexe aussi pour ChatGPT Search).

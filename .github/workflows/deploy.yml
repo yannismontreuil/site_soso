@@ -34,7 +34,12 @@ jobs:
         env:
           GOOGLE_MAPS_BROWSER_KEY: ${{ secrets.GOOGLE_MAPS_BROWSER_KEY }}
         run: |
-          python3 publier.py --live "${{ steps.pages.outputs.base_url }}/" dist
+          if [ -f site/CNAME ]; then
+            BASE_URL="https://$(tr -d '\r\n' < site/CNAME)/"
+          else
+            BASE_URL="${{ steps.pages.outputs.base_url }}/"
+          fi
+          python3 publier.py --live "$BASE_URL" dist
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
