@@ -205,7 +205,8 @@ img { display: block; max-width: 100%; }
 }
 .google-reviews [hidden] { display: none; }
 .hero-media { position: relative; overflow: hidden; border-radius: 46% 46% 17px 17px / 33% 33% 17px 17px; background: #e8ece5; box-shadow: 0 22px 48px -28px rgba(23, 59, 62, .32); }
-.hero-media img { width: 100%; height: auto; aspect-ratio: 4 / 4.35; object-fit: cover; object-position: center 15%; }
+.hero-media img { width: 100%; height: auto; aspect-ratio: 4 / 4.35; object-fit: cover; object-position: center 72%; }
+.hero-portrait img { object-position: center 15%; }
 .hero-media figcaption { position: absolute; right: 12px; bottom: 12px; padding: .35rem .7rem; border-radius: 30px; background: var(--paper); color: var(--ink); font-size: .73rem; }
 
 .care { background: var(--soft); border-block: 1px solid var(--line); }
