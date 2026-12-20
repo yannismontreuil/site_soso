@@ -21,18 +21,20 @@ Connecte-toi au compte Google propriétaire de la fiche, cherche **`Sophia Montr
 
 ---
 
-## Étape 2 — Description optimisée (728 caractères / 750 max — prête à copier-coller)
+## 2. Description optimisée (722 caractères / 750 max — prête à copier-coller)
 
-> Sophia Montreuil, kinésithérapeute diplômée d’État (EFOM Paris) et conventionnée, vous accueille au CC Thiais Village (3 rue de la Résistance, étage -1, 94320 Thiais) : parking gratuit, accès TVM et bus 382/393.
->
-> Soins personnalisés au cabinet et en balnéothérapie :
-> • Douleurs articulaires, musculaires et tendineuses (dos, lombalgie, sciatique, épaule, genou, hanche et bassin, cheville, tendinite, post-opératoire)
-> • Kinésithérapie du sport, performance sportive et condition physique
-> • Suivi cancer du sein, drainage lymphatique, cicatrices et rééducation abdominale
-> • Kinésithérapie respiratoire et cardiovasculaire
->
-> Proche Orly, Choisy-le-Roi, Chevilly-Larue, Rungis et Vitry.
-> 📞 RDV par SMS ou appel : 07 56 86 83 53
+```text
+Sophia Montreuil, kinésithérapeute diplômée d’État (EFOM Paris) et conventionnée, vous accueille au CC Thiais Village (3 rue de la Résistance, étage -1, 94320 Thiais) : parking gratuit, accès TVM et bus 382/393.
+
+Soins personnalisés au cabinet et en balnéothérapie :
+• Douleurs articulaires, musculaires et tendineuses (dos, lombalgie, sciatique, épaule, genou, hanche et bassin, cheville, tendinite, post-opératoire)
+• Kinésithérapie du sport, performance sportive et condition physique
+• Suivi cancer du sein, drainage lymphatique, cicatrices et rééducation abdominale
+• Kinésithérapie respiratoire et cardiovasculaire
+
+Proche Orly, Choisy-le-Roi, Chevilly-Larue, Rungis et Vitry.
+📞 RDV par SMS ou appel : 07 56 86 83 53
+```
 
 **Pourquoi elle est optimisée :**
 - Les **215 premiers caractères** (visibles avant « … Plus » sur mobile) répondent immédiatement aux 4 questions clés : *qui, diplôme/conventionnée, où exactement (étage -1), parking gratuit + TVM*.
@@ -90,6 +92,8 @@ https://search.google.com/local/writereview?placeid=ChIJf7SS26F15kcR6iAfjTH62KQ
 ```
 
 **SMS prêt à copier :**
-> Bonjour [Prénom], merci pour votre confiance pendant votre rééducation. Si vous avez 30 secondes, un petit avis sur Google m’aide beaucoup à faire connaître le cabinet à Thiais : https://search.google.com/local/writereview?placeid=ChIJf7SS26F15kcR6iAfjTH62KQ — Merci beaucoup, Sophia
+```text
+Bonjour [Prénom], merci pour votre confiance pendant votre rééducation. Si vous avez 30 secondes, un petit avis sur Google m’aide beaucoup à faire connaître le cabinet à Thiais : https://search.google.com/local/writereview?placeid=ChIJf7SS26F15kcR6iAfjTH62KQ — Merci beaucoup, Sophia
+```
 
 **Répondre à chaque avis reçu** (1 à 2 phrases naturelles, ex. : *« Merci beaucoup [Prénom] pour votre retour ! Ravie que vous ayez pu reprendre le sport sans douleur. »*). Objectif : **20 à 30 avis 5★ récents** pour verrouiller le Top 3 sur Thiais.
