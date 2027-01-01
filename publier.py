@@ -11,21 +11,27 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).parent
 PREVIEW = ROOT / "site"
+DEFAULT_GA4_ID = "G-WJ4MW47MVF"
 SERVICES = {
     "reeducation-fonctionnelle/": (
         "Rééducation fonctionnelle, cancer du sein, abdominale & respiratoire à Thiais",
-        "Rééducation fonctionnelle, orthopédique, post-opératoire, cancer du sein, abdominale et respiratoire",
+        "Rééducation fonctionnelle, orthopédique, post-opératoire, ondes de choc, técarthérapie, cancer du sein, abdominale et respiratoire",
         "Rééducation fonctionnelle",
+    ),
+    "ondes-de-choc-tecartherapie/": (
+        "Ondes de choc & técarthérapie à Thiais Village",
+        "Ondes de choc et técarthérapie pour tendinopathies, épine calcanéenne et douleurs musculaires",
+        "Ondes de choc & técarthérapie",
     ),
     "balneotherapie/": (
         "Balnéothérapie à Thiais Village",
-        "Balnéothérapie et rééducation en eau chaude",
+        "Kiné balnéo, balnéothérapie et rééducation en eau chaude",
         "Balnéothérapie",
     ),
     "reeducation-sportive/": (
-        "Kinésithérapie du sport & performance physique à Thiais",
-        "Kinésithérapie du sport, performance sportive et condition physique",
-        "Kiné du sport & performance",
+        "Kinésithérapie du sport, réathlétisation & performance physique à Thiais",
+        "Kinésithérapie du sport, réathlétisation, ondes de choc, técarthérapie, performance sportive et condition physique",
+        "Kiné du sport & réathlétisation",
     ),
 }
 INFO_PAGES = {
@@ -80,6 +86,24 @@ def add_page_metadata(html, site_url, page_url, legal_link="", extra_metadata=""
             f'        <a href="{legal_link}">Mentions légales</a>',
         )
     return html
+
+
+def build_analytics_embed(asset_prefix=""):
+    ga_id = os.environ.get("GA4_MEASUREMENT_ID", DEFAULT_GA4_ID).strip()
+    if ga_id and not re.fullmatch(r"G-[A-Z0-9]+", ga_id):
+        raise ValueError("GA4_MEASUREMENT_ID doit avoir le format G-XXXXXXXXXX.")
+    if not ga_id:
+        return ""
+    return (
+        f'  <script async src="https://www.googletagmanager.com/gtag/js?id={ga_id}"></script>\n'
+        "  <script>\n"
+        "    window.dataLayer = window.dataLayer || [];\n"
+        "    function gtag(){dataLayer.push(arguments);}\n"
+        "    gtag('js', new Date());\n"
+        f"    gtag('config', '{ga_id}');\n"
+        "  </script>\n"
+        f'  <script defer src="{asset_prefix}assets/analytics.js"></script>\n'
+    )
 
 
 def build_maps_embed(asset_prefix=""):
@@ -215,6 +239,8 @@ def main():
 
     try:
         maps_embed, maps_privacy = build_maps_embed("")
+        home_analytics = build_analytics_embed("") if indexable else ""
+        sub_analytics = build_analytics_embed("../") if indexable else ""
     except ValueError as error:
         parser.error(str(error))
 
@@ -225,7 +251,7 @@ def main():
         url,
         url,
         legal_link="mentions-legales.html" if has_legal else "",
-        extra_metadata=maps_embed,
+        extra_metadata=home_analytics + maps_embed,
         indexable=indexable,
     )
     html = html.replace(
@@ -280,7 +306,7 @@ def main():
             url,
             service_url,
             legal_link="../mentions-legales.html" if has_legal else "",
-            extra_metadata=build_service_jsonld(url, service_url, name, service_type, breadcrumb_label),
+            extra_metadata=sub_analytics + build_service_jsonld(url, service_url, name, service_type, breadcrumb_label),
             indexable=indexable,
         )
 
@@ -292,7 +318,7 @@ def main():
             url,
             info_url,
             legal_link="../mentions-legales.html" if has_legal else "",
-            extra_metadata=build_breadcrumb_jsonld(url, info_url, breadcrumb_label),
+            extra_metadata=sub_analytics + build_breadcrumb_jsonld(url, info_url, breadcrumb_label),
             indexable=indexable,
         )
 
